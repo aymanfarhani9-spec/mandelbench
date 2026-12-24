@@ -126,7 +126,8 @@ nav.tabs{order:3;width:100%;justify-content:stretch}
 .modal-score-val{font-size:26px}
 .toast{width:min(92vw,360px);text-align:center;bottom:calc(14px + env(safe-area-inset-bottom))}
 }
-.btn-group .btn:not(.btn-primary){flex:0 0 auto;white-space:nowrap}
+.btn-group{min-width:0;max-width:100%}
+.btn-group .btn:not(.btn-primary){flex:0 1 auto;white-space:nowrap;min-width:0}
 .btn-group #sampleBtn{flex:1 0 100%}
 .toggles label{white-space:nowrap}
 </style>
